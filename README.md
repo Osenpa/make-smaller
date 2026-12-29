@@ -72,4 +72,6 @@ Changes in each version are in the [release notes](https://osenpa.com/releases).
 
 Make Smaller is closed-source. This repository holds its description, pictures and issue tracker, and no source code. The app itself is in the Microsoft Store.
 
+Also by Osenpa: [Just Converter](https://github.com/Osenpa/just-converter) changes the format instead of the size, and [Clean Metadata](https://github.com/Osenpa/clean-metadata) removes hidden details. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
